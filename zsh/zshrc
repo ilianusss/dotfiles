@@ -43,6 +43,13 @@ if [[ "$OSTYPE" == darwin* ]]; then
     $path
   )
   function co { printf '%s' "$(cat "$@")" | pbcopy }
+
+  # /Applications/Discord.app is only a launcher: the app it starts gets no pid in macOS's app
+  # list, so AeroSpace never sees its window. Open the newest real app instead.
+  function discord {
+    local app=( "$HOME/Library/Application Support/discord"/app-*/Discord.app(N/nOn[1]) )
+    open "${app[1]:-/Applications/Discord.app}"
+  }
 fi
 
 # Linux only
