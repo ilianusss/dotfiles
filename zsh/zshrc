@@ -88,6 +88,7 @@ alias status='git status'
 alias coffee='sudo pmset -a disablesleep 1'
 alias tisane='sudo pmset -a disablesleep 0'
 alias sf='spf'
+alias dashboard="make -C $HOME/.claude stats"
 
 # cd to the last directory superfile showed when it quits (cd_on_quit in its config)
 spf() {
