@@ -81,6 +81,7 @@ alias cconf="cd $HOME/.config"
 alias cdd="cd $HOME/Desktop"
 alias cdown="cd $HOME/Downloads"
 alias cdot="cd $HOME/.dotfiles"
+alias cclaude="cd $HOME/.claude"
 
 # Tools
 alias vim='nvim'
